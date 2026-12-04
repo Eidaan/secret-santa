@@ -1,0 +1,8 @@
+node_modules/
+web/node_modules/
+web/dist/
+server/data/db.json
+server/data/uploads/*
+!server/data/uploads/.gitkeep
+*.log
+.env

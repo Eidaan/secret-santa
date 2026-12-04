@@ -1,0 +1,19 @@
+{
+  "name": "dimexon-secret-santa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dimexon Secret Santa — engagement wishlist + fair draw + reveal",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "build:web": "npm --prefix web install && npm --prefix web run build",
+    "build": "npm run build:web"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.34.3",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
